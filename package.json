@@ -1,17 +1,20 @@
 {
   "name": "media-player-state-pattern",
   "version": "1.0.0",
-  "description": "Simple State Pattern example with Media Player",
-  "main": "demo.js",
+  "description": "TypeScript State Pattern implementation with Media Player",
+  "main": "dist/demo.js",
   "scripts": {
     "build": "tsc",
-    "start": "node demo.js", 
-    "demo": "npx ts-node simple-demo.ts",
-    "interactive": "npx ts-node demo.ts",
-    "dev": "npx ts-node demo.ts"
+    "start": "node dist/demo.js",
+    "demo": "npx ts-node src/simpleDemo.ts",
+    "interactive": "npx ts-node src/demo.ts",
+    "dev": "npx ts-node src/demo.ts"
   },
-  "keywords": ["typescript", "design-patterns", "state-pattern"],
-  "author": "Your Name",
+  "keywords": [
+    "typescript",
+    "design-patterns",
+    "state-pattern"
+  ],
   "license": "MIT",
   "devDependencies": {
     "typescript": "^5.0.0",
